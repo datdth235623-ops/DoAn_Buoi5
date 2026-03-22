@@ -1,0 +1,44 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DOANB1\\QuanLyBanXeMay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1541EED-AD01-413C-A6FF-5F4871366761}|QuanLyBanXeMay.csproj|d:\\doanb1\\quanlybanxemay\\forms\\frmloaixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1541EED-AD01-413C-A6FF-5F4871366761}|QuanLyBanXeMay.csproj|solutionrelative:forms\\frmloaixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmLoaiXe.cs [Design]",
+              "DocumentMoniker": "D:\\DOANB1\\QuanLyBanXeMay\\Forms\\frmLoaiXe.cs",
+              "RelativeDocumentMoniker": "Forms\\frmLoaiXe.cs",
+              "ToolTip": "D:\\DOANB1\\QuanLyBanXeMay\\Forms\\frmLoaiXe.cs [Design]",
+              "RelativeToolTip": "Forms\\frmLoaiXe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T01:40:52.209Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
